@@ -1,0 +1,21 @@
+@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  --bronze: #d87033;
+  --offWhite: #eddbb7;
+  --sans: system-ui, "Segoe UI", Roboto, sans-serif;
+}
+
+body {
+  font-family: "Bodoni Moda", serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  background-color: #0b2d1f;
+}
