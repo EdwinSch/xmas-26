@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "course": "Amuse",
+    "description": "Zalmmousse | Rucola crème | Kaviaar",
+    "pairing": "Llopart Integral Brut Nature 2022"
+  },
+  {
+    "id": 2,
+    "course": "Voorgerecht",
+    "description": "Gegrilde coquille | Bloemkool | Truffel",
+    "pairing": "Château de Beaucastel 2019"
+  },
+  {
+    "id": 3,
+    "course": "Tussengerecht",
+    "description": "Gegrilde coquille | Bloemkool | Truffel",
+    "pairing": "Château de Beaucastel 2019"
+  },
+  {
+    "id": 4,
+    "course": "Hoofdgerecht",
+    "description": "Gegrilde coquille | Bloemkool | Truffel",
+    "pairing": "Château de Beaucastel 2019"
+  },
+  {
+    "id": 5,
+    "course": "Dessert",
+    "description": "Tiramisu Cannoli | Chocoladecoulis | Vanilleijs",
+    "pairing": "Torre,s Floralis Oro"
+  },
+  {
+    "id": 6,
+    "course": "Petitfour",
+    "description": "Koffie",
+    "pairing": "Torres Floralis Oro"
+  }
+]
