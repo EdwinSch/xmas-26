@@ -1,5 +1,3 @@
-@import url("https://fonts.googleapis.com/css2?family=Bodoni+Moda:wght@400;500;600;700&display=swap");
-
 /* Reset and Utils */
 * {
   padding: 0;
@@ -8,9 +6,15 @@
 }
 
 :root {
+  --font-heading: "Cormorant Garamond", serif;
+  --font-body: "PT Sans", sans-serif;
   --sans: system-ui, "Segoe UI", Roboto, sans-serif;
   --textPrimary: #f69f50;
   --textSecondary: #eddbb7;
+  --darkGreen: #03221a;
+  --lightGreen: #18362d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
 }
 
 .inspect {
@@ -20,13 +24,13 @@
 /* App */
 
 body {
-  font-family: "Bodoni Moda", serif;
+  font-family: var(--font-body);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
-  background-color: #03221a;
+  background-color: var(--darkGreen);
   height: 100vh;
-  padding: 1rem;
+  padding: 32px 20px;
 }
 
 .App {
@@ -35,51 +39,83 @@ body {
   align-items: center;
 
   & header {
-    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+    margin-bottom: 34px;
 
     .logo {
       display: block;
-      width: 120px;
+      width: 160px;
       height: auto;
       margin-bottom: 10px;
     }
 
-    & h1 {
-      font-size: 22px;
-      font-weight: 800;
+    & h3 {
+      font-size: 14px;
+      text-transform: uppercase;
       color: var(--textPrimary);
+      letter-spacing: 2px;
+    }
+
+    & h1 {
+      font-family: var(--font-heading);
+      font-size: 32px;
+      font-weight: 600;
+      color: var(--textSecondary);
     }
   }
 }
 
-.menu-container {
-  margin-top: 22px;
+.menu-list-container {
   display: flex;
   flex-direction: column;
-  gap: 32px;
+  gap: 24px;
+  margin-bottom: 32px;
 
-  .menu-item {
-    text-align: center;
+  .menu-card {
+    background-color: var(--lightGreen);
+    border-radius: 16px;
+    padding: 22px;
 
-    & h2 {
+    .course {
+      font-size: 12px;
+      text-transform: uppercase;
+      font-weight: 500;
       color: var(--textPrimary);
+      letter-spacing: 2px;
+      margin-bottom: 2px;
+    }
+
+    .title {
+      font-family: var(--font-heading);
       font-size: 24px;
+      text-transform: capitalize;
+      color: var(--textSecondary);
+      margin-bottom: 4px;
     }
 
     .description {
       color: var(--textSecondary);
-      font-size: 18px;
+      font-size: 15px;
+      margin-bottom: 18px;
     }
 
-    & hr {
-      margin: 12px auto;
-      width: 50%;
-      border: 1px solid var(--textPrimary);
-    }
+    .pairing-wrapper {
+      display: flex;
+      align-items: center;
+      gap: 2px;
 
-    .pairing {
-      color: var(--textSecondary);
-      font-size: 18px;
+      .material-symbols-outlined {
+        font-size: 18px;
+        color: var(--textPrimary);
+      }
+
+      .pairing {
+        font-size: 15px;
+        color: var(--textSecondary);
+      }
     }
   }
 }

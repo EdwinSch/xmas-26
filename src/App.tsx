@@ -1,20 +1,22 @@
 import logo from "./assets/Eetclub_logo.png";
 import menu from "./data/menu.json";
-import { MenuItem } from "./components/menuItem";
+import { MenuCard } from "./components/MenuCard";
 
 function App() {
   return (
     <div className="App">
       <header>
         {<img src={logo} alt="Eetclub Logo" className="logo" />}
-        <h1>Kerst 2026</h1>
+        <h3>27 december 2026</h3>
+        <h1>Christmas Tasting Menu</h1>
       </header>
 
       <main>
-        <section className="menu-container">
+        <section className="menu-list-container">
           {menu.map((item) => (
-            <MenuItem
+            <MenuCard
               key={item.id}
+              title={item.title}
               course={item.course}
               description={item.description}
               pairing={item.pairing}

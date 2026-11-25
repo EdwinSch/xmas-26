@@ -2,37 +2,36 @@
   {
     "id": 1,
     "course": "Amuse",
-    "description": "Zalmmousse | Rucola crème | Kaviaar",
+    "title": "Float my boat",
+    "description": "Brioche | Noordzeegarnaal | Avocado crème | Kaviaar",
     "pairing": "Llopart Integral Brut Nature 2022"
   },
   {
     "id": 2,
     "course": "Voorgerecht",
+    "title": "Coquille & Truffel",
     "description": "Gegrilde coquille | Bloemkool | Truffel",
     "pairing": "Château de Beaucastel 2019"
   },
   {
     "id": 3,
     "course": "Tussengerecht",
+    "title": "Stuff & some more stuff",
     "description": "Gegrilde coquille | Bloemkool | Truffel",
     "pairing": "Château de Beaucastel 2019"
   },
   {
     "id": 4,
     "course": "Hoofdgerecht",
+    "title": "Wild trio",
     "description": "Gegrilde coquille | Bloemkool | Truffel",
     "pairing": "Château de Beaucastel 2019"
   },
   {
     "id": 5,
     "course": "Dessert",
-    "description": "Tiramisu Cannoli | Chocoladecoulis | Vanilleijs",
-    "pairing": "Torre,s Floralis Oro"
-  },
-  {
-    "id": 6,
-    "course": "Petitfour",
-    "description": "Koffie",
+    "title": "Italian Stallion",
+    "description": "Tiramisu Cannoli | Chocoladecoulis | Vanilleijs | Crumble",
     "pairing": "Torres Floralis Oro"
   }
 ]
